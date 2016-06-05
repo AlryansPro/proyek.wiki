@@ -1,1 +1,4 @@
-Baru test
+Mencari fungsi 
+
+$npm install
+$npm run build
